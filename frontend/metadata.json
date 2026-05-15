@@ -1,0 +1,8 @@
+{
+  "name": "PetSense by Petco",
+  "description": "AI-powered pet wellness app that analyzes pet videos to provide instant behavior, mood, and health insights. Hackathon prototype.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
